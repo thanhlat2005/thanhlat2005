@@ -9,5 +9,6 @@
 | Project | Tools |
 |---|---|
 | 📊 [ABC Analysis of E-commerce Products](https://github.com/thanhlat2005/ABC-Analysis) | Python, pandas |
+| 🛒 [Pareto Analysis of Grocery Sales](https://github.com/thanhlat2005/Pareto-Analysis) | Python, pandas |
 | ☕ [Coffee Sales Dashboard](https://github.com/thanhlat2005/Dashboard-Coffee-PBI) | Power BI, Excel |
 | 📈 [Power BI Practice](https://github.com/thanhlat2005/pbi_project) | Power BI |
